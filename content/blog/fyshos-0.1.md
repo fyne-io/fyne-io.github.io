@@ -19,6 +19,8 @@ FyshOS set out to answer a question: can a modern desktop be built from the grou
 
 There are images for 64-bit PCs, 64-bit Arm and 32-bit PCs, each with a live mode so you can explore before installing. The one piece that is not yet Fyne is the installer - that is being worked on!
 
+![](https://fyshos.com/img/desktop.png)
+
 ## Why this matters for Fyne
 
 Fyne has always been about making it easy to build great looking apps that work everywhere. A full operating system is about the most demanding test of that idea you could design: a window manager and compositor, a login manager, a terminal, a browser, a file manager, settings, games and more, all sharing one toolkit and all needing to work together every day.
