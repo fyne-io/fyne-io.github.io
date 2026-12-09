@@ -9,9 +9,9 @@ outputs: ["HTML", "ICal"]
 events:
   # Next online contributor call. Clear "start" to show "Date to be confirmed".
   call:
-    topic: "October Contributor call"
-    start: 2026-11-13T16:00:00Z
-    end: 2026-11-13T17:00:00Z
+    topic: "December Contributor call"
+    start: 2026-12-11T16:00:00Z
+    end: 2026-12-11T17:00:00Z
     description: "Prep for the 2.9 release"
     link: "http://meet.jit.si/FyneChat"
 
